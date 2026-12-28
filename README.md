@@ -1,61 +1,36 @@
-<h1 align="center"><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Vishnu+Deb+Jha;Developer+%7C+Coder+%7C+Learner" alt="Typing SVG" />
-</p>
-</h1>
-<h3 align="center">A passionate developer from India</h3>
+# Vishnu Deb Jha
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VishnuJha100&label=Profile%20views&color=0e75b6&style=flat" alt="VishnuJha100" />
-</p>
+Backend-focused software engineer based in India, studying at **IIIT Bhubaneswar**. I build backend services, caching and rate-limiting infrastructure, and contribute to open-source data projects under the Apache Software Foundation.
+
+[Portfolio](https://vishnujha.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vishnujha100) · [jhavishnu100@gmail.com](mailto:jhavishnu100@gmail.com)
 
 ---
 
-### 🧑‍💻 About Me
+### Projects
 
-- 🎓 I'm currently pursuing my Bachelor's degree at **IIIT Bhubaneswar**
-- 🌱 I’m currently learning **Full Stack Development** and exploring **AI/ML**
-- 💻 I love building web applications and experimenting with new technologies
-- 🛠️ Projects I'm proud of:
-  - [Mini CDN](https://mini-cdn-app.onrender.com/) – Redis based CDN (simplified)
-  - [Other Projects](https://github.com/VishnuJha100?tab=repositories) – Explore more on my profile
-- 📫 Reach me at **jhavishnu100@gmail.com**
-
----
-
-### 🔧 Tech Stack
-
-- **Languages:** JavaScript, C++, Python
-- **Frontend:** React, Tailwind CSS, HTML/CSS
-- **Backend:** Node.js, Express.js
-- **Databases:** MongoDB, PostgreSQL, Redis
-- **Tools & Platforms:** Git, GitHub, VS Code, Figma
+- **[tomato-live](https://github.com/VishnuJha100/tomato-live)** — Real-time food delivery backend with ACID order state in PostgreSQL, Redis geospatial tracking (`GEOADD`/`GEOSEARCH`), heartbeat TTLs, async dispatch queue, SSE live tracking, signed webhooks, OpenAPI docs, and a React/Leaflet console. `Node.js` `PostgreSQL` `Redis` `Docker`
+- **[Mini-CDN](https://github.com/VishnuJha100/Mini-CDN)** ([live](https://mini-cdn-app.onrender.com/)) — Self-hosted CDN on Node.js and Redis with SHA-256 cache keying, Haversine geography-aware edge routing, diagnostic cache headers, and an analytics dashboard. `Node.js` `Redis` `Express`
+- **[Rate-Limiter](https://github.com/VishnuJha100/Rate-Limiter)** — Standalone HTTP rate-limiting service using Redis Lua scripts for atomic token-bucket and sliding-window decisions, persistent AOF storage, and a live metrics dashboard. `Node.js` `Redis` `Lua` `Docker`
+- **[e-commerce-app](https://github.com/VishnuJha100/e-commerce-app)** ([live](https://e-commerce-app-amber-six.vercel.app)) — Full-stack electronics storefront with JWT auth, guest-to-account cart syncing, server-verified checkout, product reviews, and order tracking. `React` `Express` `Tailwind`
+- **[Code-Sensei](https://github.com/VishnuJha100/Code-Sensei)** ([live](https://code-sensei-beta.vercel.app)) — In-browser AI code review tool using Monaco Editor and Google Gemini across 20+ languages with markdown-rendered feedback. `React` `Gemini API`
+- **[Task-Manager](https://github.com/VishnuJha100/Task-Manager)** ([live](https://task-manager-863e.vercel.app/)) — Full-stack MERN task tracker with JWT auth, status workflows, and profile uploads. `MongoDB` `Express` `React` `Node.js`
 
 ---
 
-### 📊 GitHub Stats
+### Open Source
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VishnuJha100&show_icons=true&theme=tokyonight" alt="stats" />
-  <br/>
-  <br/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VishnuJha100&layout=compact&theme=tokyonight" alt="top languages" />
-</p>
+- **apache/seatunnel** — Fixes and tests across Transform-V2 SQL `NULL` handling, Zeta realtime vertex counter baselines, Easysearch/Elasticsearch checkpoint consistency, and K8s docs ([#14409](https://github.com/apache/seatunnel/pull/14409), [#14290](https://github.com/apache/seatunnel/pull/14290), [#14057](https://github.com/apache/seatunnel/pull/14057), [#14102](https://github.com/apache/seatunnel/pull/14102)) · *open*
+- **apache/tsfile** — C++ change to skip full SPRINTZ blocks without unpacking or reconstructing values ([#1265](https://github.com/apache/tsfile/pull/1265)) · *open*
+- **apache/polaris** — Generate `prn::s3` session policy resources for FlashBlade PRN roles ([#6509](https://github.com/apache/polaris/pull/6509)) · *open*
+- **p-society/d3-web** — Landing page content updates ([#86](https://github.com/p-society/d3-web/pull/86)) · *merged*
 
 ---
 
-### 📫 Let's Connect
+### Stack
 
-<p>
-  <a href="https://www.linkedin.com/in/vishnujha100" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin" />
-  </a>
-  <a href="mailto:jhavishnu100@gmail.com" target="_blank">
-    <img alt="Gmail" src="https://img.shields.io/badge/Gmail-red?style=flat&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
-
-⭐️ *Thank you for visiting my GitHub profile! Feel free to check out my repositories and connect with me.*
-
+| Area | Tools |
+| --- | --- |
+| Languages | JavaScript, TypeScript, Java, C++, Python, SQL, Lua |
+| Backend | Node.js, Express, REST APIs, SSE, JWT, OpenAPI |
+| Data & Infra | PostgreSQL, Redis, MongoDB, Docker |
+| Frontend | React, Vite, Tailwind CSS |
